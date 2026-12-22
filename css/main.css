@@ -29,10 +29,17 @@ body {
     color: darkslategray;
     background-color: whitesmoke;
 }
+.photo {
+    max-width: 200px;
+}
 
+}
+nav a:hover {
+    color: var(--couleur-principale);
+}
 header {
-    background-color: aquamarine;
-    color: blue;
+    background-color: greenyellow;
+    color: white;
     text-align: center;
     padding: 35px;
 }
@@ -54,7 +61,7 @@ section {
 }
 
 a {
-    color: steelblue;
+    color: #164b52;
 }
 
 a:hover {
@@ -62,7 +69,9 @@ a:hover {
 }
 
 footer {
-    background-color: aquamarine;
+        background-color: greenyellow;
+        color: black;
+    }
 }
 
 /* Classe */
@@ -71,8 +80,10 @@ footer {
 }
 
 /* Sélecteur descendant */
+
 nav a {
     color: midnightblue;
+    text-decoration: none;
 }
 
 /* Groupement */
@@ -82,8 +93,9 @@ h1, h2 {
 
 @font-face {
     font-family: "Ma Police";
-    src: url("C:/module293/exercice/cv/ma police.woff2") format("woff2");
     font-display: swap;
+    src: url("../fonts/ma-police.woff2") format("woff2");
+
 }
 
 body {
