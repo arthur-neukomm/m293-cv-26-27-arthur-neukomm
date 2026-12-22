@@ -1,20 +1,26 @@
+css
 *,
 *::before,
 *::after {
     box-sizing: border-box;
 }
+
 :root {
     --couleur-principale: #1d7e89;
     --couleur-fond: rgba(30, 78, 127, 0.1);
 }
 
-h1 {rem: 2.5rem; font-size:3.5rem;}
+h1 {
+    font-size: 3.5rem;
     color: var(--couleur-principale);
-    font-weight:bold }
-h2 {rem: 2 rem; font-size:2.5rem;
-    color :var(--couleur-principale);
+    font-weight: bold;
+}
+
+h2 {
+    font-size: 2.5rem;
+    color: var(--couleur-principale);
     font-style: italic;
-    }
+}
 
 body {
     font-family: system-ui, sans-serif;
@@ -22,38 +28,66 @@ body {
     line-height: 1.5;
     color: darkslategray;
     background-color: whitesmoke;
-
 }
+
 header {
     background-color: aquamarine;
     color: blue;
     text-align: center;
     padding: 35px;
 }
-p{ text-transform:capitalize;}
+
+p {
+    text-transform: capitalize;
+}
+
 img {
     display: block;
     max-width: 100%;
     height: auto;
 }
+
 section {
     background-color: white;
     padding: 15px;
     margin: 15px;
 }
 
-a {color: steelblue;}
+a {
+    color: steelblue;
+}
 
 a:hover {
     color: midnightblue;
 }
-footer{background-color: aquamarine}
+
+footer {
+    background-color: aquamarine;
+}
+
+/* Classe */
+.ma-classe {
+    background-color: var(--couleur-fond);
+}
+
+/* Sélecteur descendant */
+nav a {
+    color: midnightblue;
+}
+
+/* Groupement */
+h1, h2 {
+    font-family: "Ma Police", Arial, sans-serif;
+}
 
 @font-face {
     font-family: "Ma Police";
-    src: url("C:\module293\exercice\cv\ma police.woff2") format("woff2");
+    src: url("C:/module293/exercice/cv/ma police.woff2") format("woff2");
     font-display: swap;
 }
+
 body {
     font-family: "Ma Police", Arial, sans-serif;
+    text-align: left;
+    line-height: 1.5;
 }
