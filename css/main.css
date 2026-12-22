@@ -1,0 +1,105 @@
+css
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+:root {
+    --couleur-principale: #1d7e89;
+    --couleur-fond: rgba(30, 78, 127, 0.1);
+}
+
+h1 {
+    font-size: 3.5rem;
+    color: var(--couleur-principale);
+    font-weight: bold;
+}
+
+h2 {
+    font-size: 2.5rem;
+    color: var(--couleur-principale);
+    font-style: italic;
+}
+
+body {
+    font-family: system-ui, sans-serif;
+    font-size: 1.125rem;
+    line-height: 1.5;
+    color: darkslategray;
+    background-color: whitesmoke;
+}
+.photo {
+    max-width: 200px;
+}
+
+}
+nav a:hover {
+    color: var(--couleur-principale);
+}
+header {
+    background-color: greenyellow;
+    color: white;
+    text-align: center;
+    padding: 35px;
+}
+
+p {
+    text-transform: capitalize;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+section {
+    background-color: white;
+    padding: 15px;
+    margin: 15px;
+}
+
+a {
+    color: #164b52;
+}
+
+a:hover {
+    color: midnightblue;
+}
+
+footer {
+        background-color: greenyellow;
+        color: black;
+    }
+}
+
+/* Classe */
+.ma-classe {
+    background-color: var(--couleur-fond);
+}
+
+/* Sélecteur descendant */
+
+nav a {
+    color: midnightblue;
+    text-decoration: none;
+}
+
+/* Groupement */
+h1, h2 {
+    font-family: "Ma Police", Arial, sans-serif;
+}
+
+@font-face {
+    font-family: "Ma Police";
+    font-display: swap;
+    src: url("../fonts/ma-police.woff2") format("woff2");
+
+}
+
+body {
+    font-family: "Ma Police", Arial, sans-serif;
+    text-align: left;
+    line-height: 1.5;
+}
