@@ -3,6 +3,14 @@
 *::after {
     box-sizing: border-box;
 }
+:root {
+    --couleur-principale: #1d7e89;
+    --couleur-fond: rgba(30, 78, 127, 0.1);
+}
+
+h1 {
+    color: var(--couleur-principale);
+}
 
 body {
     font-family: system-ui, sans-serif;
@@ -13,10 +21,10 @@ body {
 
 }
 header {
-    background-color: black;
-    color: white;
+    background-color: green;
+    color: blue;
     text-align: center;
-    padding: 20px;
+    padding: 35px;
 }
 
 img {
@@ -37,4 +45,14 @@ a {
 a:hover {
     color: midnightblue;
 }
+footer{background-color: aquamarine}
 
+@font-face {
+    font-family: "Ma Police";
+    src: url("C:\module293\exercice\cv\ma police.woff2") format("woff2");
+    font-display: swap;
+}
+
+body {
+    font-family: "Ma Police", Arial, sans-serif;
+}
